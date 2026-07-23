@@ -1,0 +1,105 @@
+.hero {
+  justify-content: space-between;
+  display: flex;
+  margin-top: 20px;
+  margin-bottom: px;
+}
+.hero .button {
+  border: none;
+  background: none;
+  list-style: none;
+}
+@media (max-width: 768px) {
+  .hero {
+    display: block;
+    min-height: 40px;
+  }
+}
+.hero h1 {
+  padding-bottom: 50px;
+}
+.hero__play {
+  display: block;
+}
+.hero__play li {
+  display: inline;
+  padding-right: 8px;
+}
+.hero__play li a {
+  display: flex;
+}
+.hero__play li {
+  align-items: center;
+}
+@media (max-width: 768px) {
+  .hero__image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+.hero {
+  background-size: cover;
+  align-items: center;
+  padding: 5.6vw;
+  min-height: 80vh;
+  background-color: transparent;
+}
+
+header strong {
+  list-style: none;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .page {
+    max-width: 300px;
+    height: 150px;
+    display: block;
+    padding-left: 32px;
+  }
+}
+.page {
+  font-family: "Edu VIC WA NT Hand", cursive;
+}
+.page__personas {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+@media (max-width: 768px) {
+  .page__personas {
+    display: block;
+  }
+}
+.page__personas h3 {
+  padding-top: 25px;
+  padding-bottom: 50px;
+}
+.page p {
+  padding-bottom: 12px;
+}
+.page h1 {
+  padding-bottom: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  background-color: #461111;
+  color: #fff;
+}
+
+.text {
+  font-size: 14px;
+}
+.text__small {
+  color: #fff;
+  background-color: transparent;
+  opacity: 1;
+  font-size: 12px;
+}
+.text__big {
+  font-size: 45px;
+}

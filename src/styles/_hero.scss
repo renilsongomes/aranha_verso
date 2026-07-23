@@ -1,0 +1,42 @@
+@use 'variaveis';
+.hero{
+    justify-content: space-between;
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: px;
+    .button{
+        border: none;
+        background: none;
+        list-style: none;
+    }
+    @media(max-width:768px){
+        display: block;
+        min-height: 40px;
+    }
+    h1{
+        padding-bottom: 50px;
+    }
+    &__play{
+        display:block ;
+        li{
+            display: inline;
+            padding-right: 8px;
+            a{display: flex;}
+            align-items: center;
+        }
+    }
+
+&__image{
+    @media(max-width:768px){
+max-width: 100%;
+height: auto;
+display: block;
+
+    }
+}
+background-size: cover;
+align-items: center;
+        padding:5.6vw;
+        min-height: 80vh;
+        background-color: transparent;
+}
